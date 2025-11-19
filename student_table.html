@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+</head>
+<body>
+
+    <h1>Student Information Table</h1>
+
+    <table border="4" style="background-color: antiquewhite;" >
+        <tr>
+            <th style="color: tomato;" >Student ID</th>
+            
+            <th style="font: bold;font-family: 'Times New Roman', Times, serif;color: tomato">Name</th>
+            <th style="color: tomato;font-family: 'Times New Roman', Times, serif">Age</th>
+            <th style="color: tomato;font-family: 'Times New Roman', Times, serif">Gender</th>
+            <th style="font-family: sans-serif;color: tomato">Marks</th>
+            <th style="font-family: 'Times New Roman', Times, serif;color: tomato" >City</th>
+        </tr>
+
+        <tr style="text-align: center; font-family: 'Times New Roman', Times, serif; padding: 20px;">
+            <td >1</td>
+            <td >Ayesha Khan</td>
+            <td>17</td>
+            <td>Female</td>
+            <td>456</td>
+            <td>Lahore</td>
+        </tr>
+
+        <tr style="text-align: center; font-family: 'Times New Roman', Times, serif; padding: 20px;">
+            <td>2</td>
+            <td>Ali Raza</td>
+            <td>18</td>
+            <td>Male</td>
+            <td>489</td>
+            <td>Karachi</td>
+        </tr>
+
+        <tr style="text-align: center; font-family: 'Times New Roman', Times, serif; padding: 20px;">
+            <td>3</td>
+            <td>Sara Ahmed</td>
+            <td>16</td>
+            <td>Female</td>
+            <td>472</td>
+            <td>Islamabad</td>
+        </tr>
+
+        <tr style="text-align: center; font-family: 'Times New Roman', Times, serif; padding: 20px;">
+            <td>4</td>
+            <td>Hamza Malik</td>
+            <td>17</td>
+            <td>Male</td>
+            <td>450</td>
+            <td>Rawalpindi</td>
+        </tr>
+
+        <tr style="text-align: center; font-family: 'Times New Roman', Times, serif; padding: 20px;">
+            <td>5</td>
+            <td>Fatima Ali</td>
+            <td>18</td>
+            <td>Female</td>
+            <td>498</td>
+            <td>Quetta</td>
+        </tr>
+
+    </table>
+
+    <button onclick="showStudentInfo()">Show Student Info</button>
+    <button onclick="showLabInfo()">Show Lab Info</button>
+    <button onclick="showalert()">Show Alert</button>
+
+
+    <script>
+    function showStudentInfo() {
+    console.log("Displaying student information...");
+    window.alert("This webpage displays student records in an HTML table.");
+    }
+    function showLabInfo() {
+    console.log("Displaying lab information...");
+    window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+    }
+    function showalert() {
+    window.alert("Hi! Ezaan");
+    }
+    </script>
+
+</body>
+</html>
